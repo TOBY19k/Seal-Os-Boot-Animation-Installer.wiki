@@ -1,0 +1,2 @@
+Welcome to the Seal-Os-Boot-Animation-Installer wiki!
+Here we will try to explain some files in the [META-INF/addons](https://github.com/TOBY19k/Seal-Os-Boot-Animation-Installer/tree/main/META-INF/addons) folder.
