@@ -1,5 +1,5 @@
 ## Function in [bootanimation-function.sh](https://github.com/TOBY19k/Seal-Os-Boot-Animation-Installer/blob/main/META-INF/addons/bootanimation-function.sh)
-### ba <-b|-backup/-f|-find/-r|-restore> <-b|-backup/-r|-restore>
+### ba <-b|-backup/-f|-find/-r|-restore> [optional: <-b|-backup/-r|-restore>]
 This function is made to find, backup, and restore boot animations. 
 #### WARNING!
 The backup and restore options will not work if  the native_anim variable is not defined.
