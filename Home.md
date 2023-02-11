@@ -3,7 +3,7 @@ Here we will explain the files in the [META-INF/addons](https://github.com/TOBY1
 ### WARNING!
 All of these addons need [Dynamic Installer](https://forum.xda-developers.com/t/zip-dual-installer-dynamic-installer-stable-4-6-b-android-10-or-earlier.4279541/).
 ### Files in [META-INF/addons](https://github.com/TOBY19k/Seal-Os-Boot-Animation-Installer/tree/main/META-INF/addons)
-* [bootanimation-function.sh](https://github.com/TOBY19k/Seal-Os-Boot-Animation-Installer/wiki/bootanimation-function.sh)
-  * Download <a id="raw-url" href="https://github.com/TOBY19k/Seal-Os-Boot-Animation-Installer/raw/main/META-INF/addons/bootanimation-function.sh">here</a>
-* [uninstall-function.sh](https://github.com/TOBY19k/Seal-Os-Boot-Animation-Installer/wiki/uninstall-function.sh)
-  * Download [here](https://github.com/TOBY19k/Seal-Os-Boot-Animation-Installer/raw/main/META-INF/addons/uninstall-function.sh)
+* [bootanimation-function.sh](/TOBY19k/Seal-Os-Boot-Animation-Installer/wiki/bootanimation-function.sh)
+  * Download [here](/TOBY19k/Seal-Os-Boot-Animation-Installer/tree/main/META-INF/addons/bootanimation-function.sh)
+* [uninstall-function.sh](/TOBY19k/Seal-Os-Boot-Animation-Installer/wiki/uninstall-function.sh)
+  * Download [here](/TOBY19k/Seal-Os-Boot-Animation-Installer/raw/main/META-INF/addons/uninstall-function.sh)
