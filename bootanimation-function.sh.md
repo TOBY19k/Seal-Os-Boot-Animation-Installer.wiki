@@ -4,11 +4,11 @@ This function is made to find, backup, and restore boot animations.
 #### WARNING!
 The backup and restore options will not work if  the native_anim variable is not defined.
 * -b or -backup
-  * Back up boot animation to the users selection (options are /sdcard, /external_sd, and /usb-otg
+  * Back up boot animation to the users selection (options are /sdcard, /external_sd, and /usb-otg)
 * -f or -find
   * Find bootanimation.zip any where in /system and /oem if nothing is found in /system then make the native_anim variable  
 * -r or -restore 
-  * Restore boot animation from the users selection (options are /sdcard, /external_sd, and /usb-otg
+  * Restore boot animation from the users selection (options are /sdcard, /external_sd, and /usb-otg) then deletes the backup folder
 #### Examples
 ```
 #backup boot animation
