@@ -7,14 +7,14 @@ Make sure to use the `end` Dynamic Installer function at the end of uninstall-sc
 META-INF/com/google/android/uninstall-script
 ```
 #!/sbin/sh
-#your uninstall script here
+#Your uninstall script here
 end "-- Done Uninstalling --"
 ```
 META-INF/com/google/android/updater-script
 ```
-# Dynamic Installer stuff
+#Add this after the #Your script starts here: comment
 if [[ $(basename "${installzip,,}") == uninstall.zip ]]; then
    run_uninstall_script
 fi
-#your install script here
+#Your install script here
 ```
