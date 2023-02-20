@@ -2,7 +2,7 @@
 ### ba <-b|-backup/-f|-find/-r|-restore> [optional: <-b|-backup/-r|-restore>]
 This function is made to find, backup, and restore boot animations. 
 #### WARNING!
-The backup and restore options will not work if  the native_anim variable is not defined.
+*The backup and restore options will not work if  the native_anim variable is not defined.*
 * -b or -backup
   * Back up boot animation to the users selection (options are /sdcard, /external_sd, and /usb-otg)
 * -f or -find
