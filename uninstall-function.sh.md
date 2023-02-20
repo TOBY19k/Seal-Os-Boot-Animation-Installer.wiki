@@ -2,7 +2,7 @@
 ### run_uninstall_script
 This function is made to extract and run uninstall-script located at META-INF/com/google/android/uninstall-script.
 #### WARNING!
-Make sure to use the `end` Dynamic Installer function at the end of uninstall-script other wise the normal install script will run after it.
+*Make sure to use the `end` Dynamic Installer function at the end of uninstall-script other wise the normal install script will run after it.*
 #### Examples
 META-INF/com/google/android/uninstall-script
 ```
@@ -12,7 +12,7 @@ end "-- Done Uninstalling --"
 ```
 META-INF/com/google/android/updater-script
 ```
-#Add this after the #Your script starts here: comment
+#Add this after line 13
 if [[ $(basename "${installzip,,}") == uninstall.zip ]]; then
    run_uninstall_script
 fi
