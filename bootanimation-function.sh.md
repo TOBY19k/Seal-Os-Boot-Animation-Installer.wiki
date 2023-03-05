@@ -10,7 +10,7 @@ This function is made to find, backup, and restore boot animations.
 * -r or -restore 
   * Restore boot animation from the users selection (options are /sdcard, /external_sd, and /usb-otg) then deletes the backup folder
 #### Examples
-```
+```bash
 #backup boot animation
 ba -b
 #or ba -backup 
