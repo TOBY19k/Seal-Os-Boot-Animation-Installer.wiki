@@ -12,16 +12,14 @@ This function is made to find, backup, and restore boot animations.
 #### Examples
 ```bash
 #backup boot animation
-ba -b
-#or ba -backup 
+ba -b #or ba -backup 
 #find boot animation
-ba -f
-#or ba -find 
-#if you have find as the first option then you can add the restore or backup option after it
+ba -f #or ba -find 
+#if you have find as the first option then,
+#you can add the restore or backup option after it
 ba -find -restore 
 ba -find -backup
 #restore boot animation
-ba -r
-#or ba -restore 
+ba -r #or ba -restore 
 ```
 
